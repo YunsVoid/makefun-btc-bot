@@ -1,5 +1,9 @@
 # btc-race-24h-20261201-1800 — trend-rider BTC bot
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/YunsVoid/makefun-btc-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/YunsVoid/makefun-btc-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A BTC trading bot for the [make.fun](https://make.fun) competition
 **btc-race-24h-20261201-1800** — "Race a BTC trading bot live for 24 hours".
 It trades Coinbase Wrapped BTC (cbBTC) against USDC, minute by minute, on
@@ -39,7 +43,7 @@ lose at most ~1.5%.
 | Fees paid | $0.81 |
 | Net PnL at 2x fees | +$33.46 (still strongly positive) |
 | Rejected orders | 0 |
-| Determinism | Two independent `grade-local` runs give the identical `result_sha256` `cf33efd04bcace73342700690b5abf9c77bb83ab5177695c9f5c38aaef819300` |
+| Determinism | Two independent `grade-local` runs give the identical `result_sha256` `c394b0e8da998d61183af35dcc4a628cdadddd7e6d5df71920eb6974b43d40a0` |
 
 Dev gate is net PnL > $0 — this clears it with a ~$34 margin, and beats
 every house baseline on the same window.
